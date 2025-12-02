@@ -74,10 +74,7 @@ const DeporteSection = () => {
               <div className="flex flex-col gap-6">
                 <div className="bg-card border border-sage/20 rounded-lg shadow-lg p-6">
                   <p className="text-sm text-foreground/90 leading-relaxed">
-                    Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum 
-                    Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum 
-                    Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum 
-                    Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum
+                 En el futuro espero poder seguir creciendo como madrij y acompañar a grupos de nenes más chicos. Me motiva mucho la idea de estar presente en sus primeros pasos dentro de la vida comunitaria, ser una referencia positiva y ayudarlos a descubrir valores, amistades y experiencias que los marquen. Siento que puedo aportar paciencia, creatividad y energía, y que esta etapa me permitirá seguir desarrollándome como persona y como líder, aprendiendo a adaptar cada actividad a las necesidades de los más pequeños.
                   </p>
                 </div>
                 <div className="bg-sage-dark rounded-lg shadow-lg p-6">
@@ -101,10 +98,7 @@ const DeporteSection = () => {
                   </div>
                   <div className="p-4">
                     <p className="text-xs text-foreground/80 leading-relaxed">
-                      Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum 
-                      Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum 
-                      Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum
-                    </p>
+Este año me voy de campamento al Rancho de Popy, una experiencia que me entusiasma mucho. Será una oportunidad para aprender nuevos contenidos, vivir actividades que me ayuden a crecer como madrij y fortalecer valores que después podré transmitir a mis janijim durante el año que viene.                    </p>
                   </div>
                 </CardContent>
               </Card>
